@@ -1,0 +1,65 @@
+body{
+  padding: 50px;
+  background:fixed
+} 
+.Card{
+  display:block;
+  justify-content:space-between;
+  align-items:center;
+
+}
+.week1{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding: 20px 3px;
+  border-radius: 20px;
+  margin-bottom: 3px;
+  margin-top: 30px;
+  margin-left: 50px;
+  margin-right:50px;
+  font-weight: 50px;
+  background-color:coral
+}
+
+.week2{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding: 20px 3px;
+  border-radius: 25px;
+  margin-bottom:3px;
+  margin-left: 50px;
+  margin-right:50px;
+  font-weight: 50px;
+  background-color:rgb(80, 212, 39)
+}
+.week3{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding: 20px 3px;
+  border-radius: 25px;
+  margin-bottom:3px;
+  margin-left: 50px;
+  margin-right:50px;
+  font-weight: 50px;
+  background-color:rgb(87, 34, 233)
+}
+.Card h2{
+  display:flex;
+  color:indigo;
+  align-items: center;
+  justify-content: center;
+}
+.info{
+  color:rgb(243, 245, 245);
+  font-size: medium;
+  font-style:inherit;
+  font-weight:bold;
+}
+@media (max-width: 768px) {
+  .App {
+    padding: 10px;
+  }
+}
